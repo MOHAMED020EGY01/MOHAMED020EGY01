@@ -204,8 +204,8 @@ Improve
 | Active owned repositories scanned | 14 |
 | Private repository scan | Disabled — add PROFILE_STATS_TOKEN to include private repositories |
 | Contributions in the last year | See GitHub activity |
-| Source-code lines analyzed | 48,266 |
-| Languages detected | 15 |
+| Source-code lines analyzed | 48,293 |
+| Languages detected | 16 |
 
 <p align="center">
   <img src="./assets/language-distribution.svg" width="900" alt="Actual source-code language distribution">
@@ -216,7 +216,7 @@ Improve
 | Kotlin | 14,764 | 30.6% |
 | TypeScript | 9,900 | 20.5% |
 | PHP | 7,907 | 16.4% |
-| JavaScript | 7,459 | 15.5% |
+| JavaScript | 7,459 | 15.4% |
 | HTML | 4,280 | 8.9% |
 | Blade | 2,360 | 4.9% |
 | CSS | 892 | 1.8% |

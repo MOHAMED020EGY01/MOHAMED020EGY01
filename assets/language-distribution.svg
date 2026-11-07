@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="630" viewBox="0 0 900 630">
 <rect width="100%" height="100%" rx="24" fill="#0d1117"/>
 <text x="48" y="48" fill="#f0f6fc" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700">My Code Distribution</text>
-<text x="48" y="75" fill="#8b949e" font-family="Arial,Helvetica,sans-serif" font-size="14">Actual source-code lines • 14 active repositories • 48,266 lines</text>
+<text x="48" y="75" fill="#8b949e" font-family="Arial,Helvetica,sans-serif" font-size="14">Actual source-code lines • 14 active repositories • 48,293 lines</text>
 <text x="48" y="112" fill="#f0f6fc" font-family="Arial,Helvetica,sans-serif" font-size="16">Kotlin</text>
 <rect x="180" y="96" width="470" height="20" rx="10" fill="#21262d"/>
 <rect x="180" y="96" width="470.0" height="20" rx="10" fill="#58A6FF"/>
@@ -20,7 +20,7 @@
 <text x="48" y="238" fill="#f0f6fc" font-family="Arial,Helvetica,sans-serif" font-size="16">JavaScript</text>
 <rect x="180" y="222" width="470" height="20" rx="10" fill="#21262d"/>
 <rect x="180" y="222" width="237.5" height="20" rx="10" fill="#F0883E"/>
-<text x="680" y="238" fill="#f0f6fc" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">15.5%</text>
+<text x="680" y="238" fill="#f0f6fc" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700">15.4%</text>
 <text x="830" y="238" text-anchor="end" fill="#8b949e" font-family="Arial,Helvetica,sans-serif" font-size="13">7,459 lines</text>
 <text x="48" y="280" fill="#f0f6fc" font-family="Arial,Helvetica,sans-serif" font-size="16">HTML</text>
 <rect x="180" y="264" width="470" height="20" rx="10" fill="#21262d"/>
