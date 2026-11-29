@@ -204,7 +204,7 @@ Improve
 | Active owned repositories scanned | 14 |
 | Private repository scan | Disabled — add PROFILE_STATS_TOKEN to include private repositories |
 | Contributions in the last year | See GitHub activity |
-| Source-code lines analyzed | 48,293 |
+| Source-code lines analyzed | 51,022 |
 | Languages detected | 16 |
 
 <p align="center">
@@ -213,15 +213,15 @@ Improve
 
 | Language | Code lines | Share |
 |---|---:|---:|
-| Kotlin | 14,764 | 30.6% |
-| TypeScript | 9,900 | 20.5% |
-| PHP | 7,907 | 16.4% |
-| JavaScript | 7,459 | 15.4% |
-| HTML | 4,280 | 8.9% |
-| Blade | 2,360 | 4.9% |
-| CSS | 892 | 1.8% |
+| Kotlin | 17,488 | 34.3% |
+| TypeScript | 9,900 | 19.4% |
+| PHP | 7,907 | 15.5% |
+| JavaScript | 7,459 | 14.6% |
+| HTML | 4,280 | 8.4% |
+| Blade | 2,360 | 4.6% |
+| CSS | 892 | 1.7% |
 | Arduino Sketch | 188 | 0.4% |
-| Gradle | 174 | 0.4% |
+| Gradle | 174 | 0.3% |
 | Bourne Shell | 117 | 0.2% |
 | SCSS | 98 | 0.2% |
 | DOS Batch | 71 | 0.1% |
