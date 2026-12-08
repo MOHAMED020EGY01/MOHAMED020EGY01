@@ -201,11 +201,11 @@ Improve
 
 | Metric | Value |
 |---|---:|
-| Active owned repositories scanned | 14 |
+| Active owned repositories scanned | 15 |
 | Private repository scan | Disabled — add PROFILE_STATS_TOKEN to include private repositories |
 | Contributions in the last year | See GitHub activity |
-| Source-code lines analyzed | 51,022 |
-| Languages detected | 16 |
+| Source-code lines analyzed | 51,094 |
+| Languages detected | 17 |
 
 <p align="center">
   <img src="./assets/language-distribution.svg" width="900" alt="Actual source-code language distribution">
@@ -213,7 +213,7 @@ Improve
 
 | Language | Code lines | Share |
 |---|---:|---:|
-| Kotlin | 17,488 | 34.3% |
+| Kotlin | 17,488 | 34.2% |
 | TypeScript | 9,900 | 19.4% |
 | PHP | 7,907 | 15.5% |
 | JavaScript | 7,459 | 14.6% |
@@ -224,5 +224,5 @@ Improve
 | Gradle | 174 | 0.3% |
 | Bourne Shell | 117 | 0.2% |
 | SCSS | 98 | 0.2% |
-| DOS Batch | 71 | 0.1% |
+| Python | 72 | 0.1% |
 <!-- PROFILE_STATS_END -->
