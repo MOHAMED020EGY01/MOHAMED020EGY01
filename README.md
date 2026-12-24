@@ -134,6 +134,15 @@ An implementation of RSA encryption built from scratch — key generation, encry
 
 ---
 
+### 💡 ESP32 LED Controller
+**ESP32 • C++ • JavaScript • Web UI**
+
+A web control panel for switching 16 LEDs through an ESP32 and shift registers, with all-on/all-off and RGB sequence controls.
+
+**Repository:** [MOHAMED020EGY01/ESP32-LED-Controller-in-WEB](https://github.com/MOHAMED020EGY01/ESP32-LED-Controller-in-WEB)
+
+---
+
 ## 🐍 Contribution Snake
 
 <p align="center">
