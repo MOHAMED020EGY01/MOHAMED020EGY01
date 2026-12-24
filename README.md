@@ -121,7 +121,7 @@ A Laravel-based service platform focused on API-driven application architecture.
 
 A smart waste-sorting system combining computer vision and embedded hardware for real-world object classification and sorting.
 
-**Status:** Private project
+**Repository:** [MOHAMED020EGY01/Smart_Basket](https://github.com/MOHAMED020EGY01/Smart_Basket)
 
 ---
 
