@@ -10,9 +10,9 @@
 
 <p align="center">
   <a href="https://github.com/MOHAMED020EGY01?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-View-111827?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/Repositories-View-111827?style=for-the-badge&logo=github&logoColor=white" alt="View repositories" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=MOHAMED020EGY01&style=for-the-badge&label=PROFILE+VIEWS&color=38BDF8" />
+  <img src="https://komarev.com/ghpvc/?username=MOHAMED020EGY01&style=for-the-badge&label=PROFILE+VIEWS&color=38BDF8" alt="Profile views counter" />
 </p>
 
 ---
@@ -70,19 +70,19 @@ ESP32 projects, sensors, device control and software that connects physical hard
 ## 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,react,nextjs,ts,js,html,css,tailwind&perline=9" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,react,nextjs,ts,js,html,css,tailwind&perline=9" alt="PHP, Laravel, React, Next.js, TypeScript, JavaScript, HTML, CSS and Tailwind" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,python,pytorch,opencv&perline=9" />
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,python,pytorch,opencv&perline=9" alt="Kotlin, Android Studio, Python, PyTorch and OpenCV" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,redis,docker,git,github,linux&perline=9" />
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,redis,docker,git,github,linux&perline=9" alt="MySQL, SQLite, Redis, Docker, Git, GitHub and Linux" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=unity,cs,blender,arduino&perline=9" />
+  <img src="https://skillicons.dev/icons?i=unity,cs,blender,arduino&perline=9" alt="Unity, C#, Blender and Arduino" />
 </p>
 
 ---
