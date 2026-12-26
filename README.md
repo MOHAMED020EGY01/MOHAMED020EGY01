@@ -220,8 +220,8 @@ Improve
 | Metric | Value |
 |---|---:|
 | Active owned repositories scanned | 16 |
-| Private repository scan | Enabled — private repositories included |
-| Contributions in the last year | 431 |
+| Private repository scan | Disabled — add PROFILE_STATS_TOKEN to include private repositories |
+| Contributions in the last year | See GitHub activity |
 | Source-code lines analyzed | 64,620 |
 | Languages detected | 21 |
 
