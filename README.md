@@ -156,12 +156,12 @@ A web control panel for switching 16 LEDs through an ESP32 and shift registers, 
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MOHAMED020EGY01&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true&rank_icon=github" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MOHAMED020EGY01&layout=compact&hide_border=true&theme=tokyonight&langs_count=8&count_private=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api?username=MOHAMED020EGY01&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true&rank_icon=github" height="180" alt="GitHub stats for MOHAMED020EGY01" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MOHAMED020EGY01&layout=compact&hide_border=true&theme=tokyonight&langs_count=8&count_private=true" height="180" alt="Most used languages for MOHAMED020EGY01" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=MOHAMED020EGY01&theme=tokyonight&hide_border=true&mode=weekly" width="70%" />
+  <img src="https://streak-stats.demolab.com?user=MOHAMED020EGY01&theme=tokyonight&hide_border=true&mode=weekly" width="70%" alt="GitHub contribution streak for MOHAMED020EGY01" />
 </p>
 
 
@@ -200,7 +200,7 @@ Improve
 
 <p align="center">
   <a href="https://github.com/MOHAMED020EGY01">
-    <img src="https://img.shields.io/badge/GitHub-MOHAMED020EGY01-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-MOHAMED020EGY01-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile of MOHAMED020EGY01" />
   </a>
 </p>
 
@@ -209,7 +209,7 @@ Improve
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&animation=fadeIn" width="100%" alt="" />
 </p>
 
 ---
