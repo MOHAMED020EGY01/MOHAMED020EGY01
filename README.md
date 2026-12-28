@@ -37,30 +37,22 @@ I enjoy taking a problem from **idea → architecture → implementation → wor
 <table>
   <tr>
     <td width="50%" valign="top">
-
-### 🌐 Full-Stack
-Laravel APIs, authentication, databases, real-time systems, React interfaces and business applications.
-
+      <h3>🌐 Full-Stack</h3>
+      <p>Laravel APIs, authentication, databases, real-time systems, React interfaces and business applications.</p>
     </td>
     <td width="50%" valign="top">
-
-### 📱 Android
-Kotlin and Jetpack Compose applications with local data, background work, widgets and polished UI.
-
+      <h3>📱 Android</h3>
+      <p>Kotlin and Jetpack Compose applications with local data, background work, widgets and polished UI.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-
-### 🧠 AI & Computer Vision
-Object detection, image processing, inference pipelines and AI systems connected to real-world inputs.
-
+      <h3>🧠 AI &amp; Computer Vision</h3>
+      <p>Object detection, image processing, inference pipelines and AI systems connected to real-world inputs.</p>
     </td>
     <td width="50%" valign="top">
-
-### 🔌 IoT
-ESP32 projects, sensors, device control and software that connects physical hardware with web and AI systems.
-
+      <h3>🔌 IoT</h3>
+      <p>ESP32 projects, sensors, device control and software that connects physical hardware with web and AI systems.</p>
     </td>
   </tr>
 </table>
