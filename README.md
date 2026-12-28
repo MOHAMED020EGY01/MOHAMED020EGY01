@@ -117,15 +117,6 @@ A smart waste-sorting system combining computer vision and embedded hardware for
 
 ---
 
-### 🔐 RSA Encryption in Python
-**Python • Cryptography • Math**
-
-An implementation of RSA encryption built from scratch — key generation, encryption, and decryption without relying on ready-made crypto libraries.
-
-**Repository:** [MOHAMED020EGY01/RSA-Encryption-In-Python](https://github.com/MOHAMED020EGY01/RSA-Encryption-In-Python)
-
----
-
 ### 💡 ESP32 LED Controller
 **ESP32 • C++ • JavaScript • Web UI**
 
