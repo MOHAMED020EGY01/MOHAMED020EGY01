@@ -202,10 +202,10 @@ Improve
 
 | Metric | Value |
 |---|---:|
-| Active owned repositories scanned | 16 |
+| Active owned repositories scanned | 15 |
 | Private repository scan | Disabled — add PROFILE_STATS_TOKEN to include private repositories |
 | Contributions in the last year | See GitHub activity |
-| Source-code lines analyzed | 64,620 |
+| Source-code lines analyzed | 64,548 |
 | Languages detected | 21 |
 
 <p align="center">
@@ -219,7 +219,7 @@ Improve
 | PHP | 7,907 | 12.2% |
 | JavaScript | 7,464 | 11.6% |
 | HTML | 4,389 | 6.8% |
-| Python | 3,876 | 6.0% |
+| Python | 3,804 | 5.9% |
 | CSS | 2,933 | 4.5% |
 | C++ | 2,564 | 4.0% |
 | Blade | 2,360 | 3.7% |

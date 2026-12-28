@@ -19,7 +19,7 @@
 <circle class="dot" cx="1010" cy="115" r="5" fill="#3FB950"/>
 <path d="M70 205 C280 125 430 235 620 155 S980 115 1140 200"
       fill="none" stroke="#1f6feb" stroke-width="2" opacity=".5"/>
-<text x="70" y="98" class="title">mohamed mohamed</text>
-<text x="70" y="140" class="sub">Software Developer</text>
-<text x="70" y="184" class="small">16 active owned repositories</text>
+<text x="70" y="98" class="title">Mohamed .H Mohamed</text>
+<text x="70" y="140" class="sub">Software developer crafting web platforms, AI tools and games — Laravel, React, Python, Unity 2D and Blender. Always building.</text>
+<text x="70" y="184" class="small">15 active owned repositories</text>
 </svg>
