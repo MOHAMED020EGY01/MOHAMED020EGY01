@@ -177,7 +177,7 @@ A course and exam management platform with exam and question clipboard tools for
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=MOHAMED020EGY01&theme=tokyonight&hide_border=true&mode=weekly" width="70%" alt="GitHub contribution streak for MOHAMED020EGY01" />
+  <img src="./assets/streak-card.svg" width="70%" alt="GitHub contribution streak for MOHAMED020EGY01" />
 </p>
 
 
