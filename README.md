@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/MOHAMED020EGY01">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=I+build+software+that+connects+people%2C+data+and+devices.;Laravel+%2B+React+%2B+Next.js;Kotlin+%2B+Jetpack+Compose;Computer+Vision+%2B+Python;ESP32+%2B+IoT;Always+learning.+Always+building." alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=I+build+software+that+connects+people%2C+data+and+devices.;Laravel+APIs+%2B+React;Kotlin+%2B+Jetpack+Compose;Computer+Vision+%2B+Python;Unity+2D+%2B+Blender;ESP32+%2B+IoT;Always+learning.+Always+building." alt="Typing animation" />
   </a>
 </p>
 
@@ -19,16 +19,16 @@
 
 ## 👨‍💻 About
 
-I'm **Mohamed Mohamed**, a software developer working across web applications, Android development, AI/computer vision, and connected hardware.
+I'm **Mohamed Mohamed**, a software developer crafting web platforms, AI tools and games — working across Laravel backends, Android apps, computer vision, Unity 2D games, Blender 3D and connected hardware.
 
 I enjoy taking a problem from **idea → architecture → implementation → working system**.
 
-- **Backend:** Laravel, PHP, REST APIs, MySQL
-- **Frontend:** React, Next.js, TypeScript
+- **Backend:** Laravel, PHP, REST APIs, MySQL, Redis
+- **Frontend:** React, Inertia, TypeScript
 - **Android:** Kotlin, Jetpack Compose
-- **AI:** Python, PyTorch, Computer Vision, Object Detection
+- **AI:** Python, PyTorch, YOLO, Computer Vision, Object Detection
+- **Games & 3D:** Unity 2D, C#, Blender
 - **IoT:** ESP32, ESP32-CAM, sensors and hardware control
-- **3D:** Unity, C#, Blender
 
 ---
 
@@ -55,6 +55,16 @@ I enjoy taking a problem from **idea → architecture → implementation → wor
       <p>ESP32 projects, sensors, device control and software that connects physical hardware with web and AI systems.</p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎮 Games &amp; 3D</h3>
+      <p>Unity 2D games in C# with physics-based gameplay, and Blender modelling and character animation.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎓 E-Learning Platforms</h3>
+      <p>Course and exam systems with protected video, payments, live sessions, assessments and AI summaries.</p>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -62,24 +72,38 @@ I enjoy taking a problem from **idea → architecture → implementation → wor
 ## 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,react,nextjs,ts,js,html,css,tailwind&perline=9" alt="PHP, Laravel, React, Next.js, TypeScript, JavaScript, HTML, CSS and Tailwind" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,react,ts,js,html,css,tailwind&perline=9" alt="PHP, Laravel, React, TypeScript, JavaScript, HTML, CSS and Tailwind" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,python,pytorch,opencv&perline=9" alt="Kotlin, Android Studio, Python, PyTorch and OpenCV" />
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,python,fastapi,pytorch,opencv&perline=9" alt="Kotlin, Android Studio, Python, FastAPI, PyTorch and OpenCV" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,redis,docker,git,github,linux&perline=9" alt="MySQL, SQLite, Redis, Docker, Git, GitHub and Linux" />
+  <img src="https://skillicons.dev/icons?i=mysql,redis,git,github,linux&perline=9" alt="MySQL, Redis, Git, GitHub and Linux" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=unity,cs,blender,arduino&perline=9" alt="Unity, C#, Blender and Arduino" />
+  <img src="https://skillicons.dev/icons?i=unity,cs,blender&perline=9" alt="Unity, C# and Blender" />
 </p>
 
 ---
 
 ## 🚀 Selected Work
+
+### 🎓 Graduation Server *(private)*
+**Laravel 12 • PHP • MySQL • Sanctum • LiveKit • Pusher • Redis**
+
+E-learning platform backend API with courses, protected video, Paymob payments, LiveKit live sessions, realtime chat, assessments and AI summaries.
+
+---
+
+### 🚀 TheFirstProject2D *(private)*
+**Unity 6000.4.6f1 • C# • URP 2D • Cinemachine**
+
+A 2D lunar-lander game with physics-based landing, fuel and health management, three levels, defense turrets and pickups.
+
+---
 
 ### 📱 HabitFlow
 **Kotlin • Jetpack Compose • Room • WorkManager • Glance**
@@ -91,7 +115,7 @@ A local-first Android habit tracking application with rich UI, custom scheduling
 ---
 
 ### 🏢 Project Management System
-**Laravel • PHP • MySQL • Redis • Fortify • Sanctum • Pusher/Socket**
+**Laravel • PHP • MySQL • REST API • Real-time Chat**
 
 A team-oriented platform for projects, tasks, users, collaboration, real-time chat, notifications, company organization and role-based access.
 
@@ -100,18 +124,18 @@ A team-oriented platform for projects, tasks, users, collaboration, real-time ch
 ---
 
 ### 🔧 Smart Service
-**Laravel • PHP • REST API**
+**Laravel 11 • PHP • Sanctum • REST API**
 
-A Laravel-based service platform focused on API-driven application architecture.
+A service-booking REST API with service providers, orders, ratings and chat.
 
 **Repository:** [MOHAMED020EGY01/smart_service](https://github.com/MOHAMED020EGY01/smart_service)
 
 ---
 
 ### ♻️ Smart Basket
-**AI • Computer Vision • ESP32-CAM • FastAPI • YOLO • IoT**
+**Python • FastAPI • YOLO • PyTorch • React • ESP32 • IoT**
 
-A smart waste-sorting system combining computer vision and embedded hardware for real-world object classification and sorting.
+An AI-powered smart recycling bin that senses, classifies and physically sorts recyclables autonomously, combining computer vision with embedded hardware.
 
 **Repository:** [MOHAMED020EGY01/Smart_Basket](https://github.com/MOHAMED020EGY01/Smart_Basket)
 
@@ -160,7 +184,7 @@ A course and exam management platform with exam and question clipboard tools for
 ## 🧭 Current Direction
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2400&pause=700&color=A5B4FC&center=true&vCenter=true&width=850&lines=Backend+Architecture;Modern+Laravel+APIs;React+%2F+Next.js;Kotlin+%2F+Jetpack+Compose;AI+%2F+Computer+Vision;IoT+%2F+ESP32" alt="Current direction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2400&pause=700&color=A5B4FC&center=true&vCenter=true&width=850&lines=Backend+Architecture;Modern+Laravel+APIs;E-Learning+Platforms;Kotlin+%2F+Jetpack+Compose;AI+%2F+Computer+Vision;Unity+2D+Games+%2F+Blender;IoT+%2F+ESP32" alt="Current direction" />
 </p>
 
 ---
@@ -197,7 +221,7 @@ Improve
 </p>
 
 <p align="center">
-  <sub>Web • Kotlin • AI • IoT • 3D</sub>
+  <sub>Web • Android • AI • IoT • Games &amp; 3D</sub>
 </p>
 
 <p align="center">
