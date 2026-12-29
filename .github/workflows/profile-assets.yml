@@ -369,6 +369,121 @@ jobs:
                   y += 26
               (ASSETS / "top-languages-card.svg").write_text(_card_shell("Top Languages", "".join(body)), encoding="utf-8")
 
+          def _fetch_contributions_year(year):
+              url = (f"https://github.com/users/{USER}/contributions"
+                     f"?from={year}-01-01&to={year}-12-31")
+              req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+              page = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "ignore")
+              id_date = {}
+              for m in re.finditer(r'<td[^>]*data-date="(\d{4}-\d{2}-\d{2})"[^>]*id="([^"]+)"', page):
+                  id_date[m.group(2)] = m.group(1)
+              for m in re.finditer(r'<td[^>]*id="([^"]+)"[^>]*data-date="(\d{4}-\d{2}-\d{2})"', page):
+                  id_date[m.group(1)] = m.group(2)
+              days = {}
+              for m in re.finditer(r'for="([^"]+)"[^>]*>(?:(\d[\d,]*) contributions?|No contributions) on ', page):
+                  date = id_date.get(m.group(1))
+                  if date:
+                      days[date] = int((m.group(2) or "0").replace(",", ""))
+              if not days:  # older aria-label format
+                  for m in re.finditer(r'aria-label="(?:(\d[\d,]*) contributions?|No contributions) on ([A-Za-z]+ \d{1,2}, \d{4})"', page):
+                      date = dt.datetime.strptime(m.group(2), "%B %d, %Y").date().isoformat()
+                      days[date] = int((m.group(1) or "0").replace(",", ""))
+              return days
+
+          def _week_start(day):
+              return day - dt.timedelta(days=(day.weekday() + 1) % 7)  # Sunday
+
+          def make_streak_card(profile):
+              """Generate assets/streak-card.svg; return True on success.
+              On any fetch/parse failure keep the previous card untouched."""
+              try:
+                  created = (profile.get("created_at") or "2024-08-25")[:10]
+                  start_year = int(created[:4])
+                  today = dt.date.today()
+                  merged = {}
+                  if TOKEN:  # GraphQL includes private contributions
+                      query = """
+                      query($from: DateTime!, $to: DateTime!) {
+                        viewer { contributionsCollection(from: $from, to: $to) {
+                          contributionCalendar { weeks { contributionDays {
+                            date contributionCount } } } } }
+                      }"""
+                      try:
+                          for year in range(start_year, today.year + 1):
+                              result = api_json(
+                                  "https://api.github.com/graphql", method="POST",
+                                  payload={"query": query, "variables": {
+                                      "from": f"{year}-01-01T00:00:00Z",
+                                      "to": f"{year}-12-31T23:59:59Z"}})
+                              weeks = (result["data"]["viewer"]["contributionsCollection"]
+                                       ["contributionCalendar"]["weeks"])
+                              for week in weeks:
+                                  for day in week["contributionDays"]:
+                                      merged[day["date"]] = day["contributionCount"]
+                      except Exception:
+                          merged = {}
+                  if not merged:  # public page fallback
+                      for year in range(start_year, today.year + 1):
+                          merged.update(_fetch_contributions_year(year))
+                  if not merged:
+                      return False
+                  days = {dt.date.fromisoformat(d): c for d, c in merged.items()
+                          if created <= d <= today.isoformat()}
+                  if not days:
+                      return False
+                  total = sum(days.values())
+                  active_weeks = sorted({_week_start(d) for d, c in days.items() if c > 0})
+                  if not active_weeks:
+                      return False
+                  # longest run of consecutive weeks
+                  longest = current_run = 1
+                  longest_end = run_start = active_weeks[0]
+                  longest_start = active_weeks[0]
+                  for prev, cur in zip(active_weeks, active_weeks[1:]):
+                      if (cur - prev).days == 7:
+                          current_run += 1
+                      else:
+                          current_run, run_start = 1, cur
+                      if current_run > longest:
+                          longest, longest_start, longest_end = current_run, run_start, cur
+                  # current streak: run ending this week, or last week if
+                  # this week has no contribution yet
+                  this_week = _week_start(today)
+                  if active_weeks[-1] in (this_week, this_week - dt.timedelta(days=7)):
+                      streak, streak_start = 1, active_weeks[-1]
+                      for prev, cur in zip(reversed(active_weeks[:-1]), reversed(active_weeks[1:])):
+                          if (cur - prev).days == 7:
+                              streak, streak_start = streak + 1, prev
+                          else:
+                              break
+                      streak_end = active_weeks[-1]
+                  else:
+                      streak, streak_start, streak_end = 0, today, today
+                  fmt = lambda d: d.strftime("%b %-d, %Y")
+                  fmt_short = lambda d: d.strftime("%b %-d")
+                  created_date = dt.date.fromisoformat(created)
+                  svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
+          <rect width="100%" height="100%" rx="12" fill="#1a1b27"/>
+          <line x1="300" y1="35" x2="300" y2="185" stroke="#414868" stroke-width="1"/>
+          <line x1="600" y1="35" x2="600" y2="185" stroke="#414868" stroke-width="1"/>
+          <text x="150" y="88" text-anchor="middle" fill="#c0caf5" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="700">{total:,}</text>
+          <text x="150" y="128" text-anchor="middle" fill="#a9b1d6" font-family="Arial,Helvetica,sans-serif" font-size="17">Total Contributions</text>
+          <text x="150" y="158" text-anchor="middle" fill="#38bdae" font-family="Arial,Helvetica,sans-serif" font-size="14">{fmt(created_date)} - Present</text>
+          <circle cx="450" cy="82" r="48" fill="none" stroke="#f7768e" stroke-width="5"/>
+          <path d="M450 18 c7 10 13 16 13 25 a13 13 0 1 1 -26 0 c0 -9 6 -15 13 -25z" fill="#ff9e64"/>
+          <text x="450" y="100" text-anchor="middle" fill="#c0caf5" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="700">{streak}</text>
+          <text x="450" y="158" text-anchor="middle" fill="#f7768e" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700">Week Streak</text>
+          <text x="450" y="184" text-anchor="middle" fill="#38bdae" font-family="Arial,Helvetica,sans-serif" font-size="14">{fmt_short(streak_start)} - {fmt_short(streak_end + dt.timedelta(days=6))}</text>
+          <text x="750" y="88" text-anchor="middle" fill="#c0caf5" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="700">{longest}</text>
+          <text x="750" y="128" text-anchor="middle" fill="#a9b1d6" font-family="Arial,Helvetica,sans-serif" font-size="17">Longest Week Streak</text>
+          <text x="750" y="158" text-anchor="middle" fill="#38bdae" font-family="Arial,Helvetica,sans-serif" font-size="14">{fmt_short(longest_start)} - {fmt_short(longest_end + dt.timedelta(days=6))}</text>
+          </svg>'''
+                  (ASSETS / "streak-card.svg").write_text(svg, encoding="utf-8")
+                  return True
+              except Exception as exc:
+                  print(f"Streak card generation failed ({exc}); keeping existing card.")
+                  return False
+
           def project_section(repos):
               selected = sorted(
                   repos,
@@ -475,6 +590,7 @@ jobs:
               make_language_chart(totals, len(scanned))
               make_activity_card(contribution_count, len(scanned), total_lines, len(totals), profile)
               make_top_languages_card(totals)
+              streak_ok = make_streak_card(profile)
           
               tech_table = language_table(totals)
               private_status = (
@@ -520,6 +636,10 @@ jobs:
               readme = re.sub(
                   r"https://github-profile-summary-cards\.vercel\.app/api/cards/most-commit-language[^\"']*",
                   "./assets/top-languages-card.svg", readme)
+              if streak_ok or (ASSETS / "streak-card.svg").exists():
+                  readme = re.sub(
+                      r"https://streak-stats\.demolab\.com[^\"']*",
+                      "./assets/streak-card.svg", readme)
               readme_path.write_text(readme, encoding="utf-8")
           
               shutil.rmtree(WORK, ignore_errors=True)
