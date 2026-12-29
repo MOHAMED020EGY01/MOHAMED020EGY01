@@ -172,8 +172,8 @@ A course and exam management platform with exam and question clipboard tools for
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MOHAMED020EGY01&theme=tokyonight" height="180" alt="GitHub stats for MOHAMED020EGY01" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MOHAMED020EGY01&theme=tokyonight" height="180" alt="Most committed languages for MOHAMED020EGY01" />
+  <img src="./assets/activity-card.svg" height="180" alt="GitHub stats for MOHAMED020EGY01" />
+  <img src="./assets/top-languages-card.svg" height="180" alt="Most committed languages for MOHAMED020EGY01" />
 </p>
 
 <p align="center">
