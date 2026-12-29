@@ -172,11 +172,6 @@ A course and exam management platform with exam and question clipboard tools for
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="./assets/activity-card.svg" height="180" alt="GitHub stats for MOHAMED020EGY01" />
-  <img src="./assets/top-languages-card.svg" height="180" alt="Most committed languages for MOHAMED020EGY01" />
-</p>
-
-<p align="center">
   <img src="./assets/streak-card.svg" width="70%" alt="GitHub contribution streak for MOHAMED020EGY01" />
 </p>
 
