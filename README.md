@@ -117,12 +117,21 @@ A smart waste-sorting system combining computer vision and embedded hardware for
 
 ---
 
-### 💡 ESP32 LED Controller
-**ESP32 • C++ • JavaScript • Web UI**
+### 🏋️ Gym Management System
+**Laravel • PHP • MySQL • Sanctum**
 
-A web control panel for switching 16 LEDs through an ESP32 and shift registers, with all-on/all-off and RGB sequence controls.
+A gym management system built with Laravel, covering members, plans and day-to-day gym operations.
 
-**Repository:** [MOHAMED020EGY01/ESP32-LED-Controller-in-WEB](https://github.com/MOHAMED020EGY01/ESP32-LED-Controller-in-WEB)
+**Repository:** [MOHAMED020EGY01/Gym](https://github.com/MOHAMED020EGY01/Gym)
+
+---
+
+### 📝 Exam Platform
+**Laravel 12 • Inertia • TypeScript**
+
+A course and exam management platform with exam and question clipboard tools for copying, moving and duplicating content between courses.
+
+**Repository:** [MOHAMED020EGY01/Exam](https://github.com/MOHAMED020EGY01/Exam)
 
 ---
 
