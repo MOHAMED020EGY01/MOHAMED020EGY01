@@ -30,6 +30,8 @@ I enjoy taking a problem from **idea → architecture → implementation → wor
 - **Games & 3D:** Unity 2D, C#, Blender
 - **IoT:** ESP32, ESP32-CAM, sensors and hardware control
 
+> **Start here:** [Smart Basket](https://github.com/MOHAMED020EGY01/Smart_Basket) for AI + IoT, [HabitFlow](https://github.com/MOHAMED020EGY01/HabitFlow) for Android, and [Exam Platform](https://github.com/MOHAMED020EGY01/Exam) for Laravel — the quickest tour of how I build across stacks.
+
 ---
 
 ## ⚡ What I Build
