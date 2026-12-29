@@ -211,11 +211,11 @@ Improve
 
 | Metric | Value |
 |---|---:|
-| Active owned repositories scanned | 15 |
+| Active owned repositories scanned | 6 |
 | Private repository scan | Disabled — add PROFILE_STATS_TOKEN to include private repositories |
 | Contributions in the last year | See GitHub activity |
-| Source-code lines analyzed | 64,548 |
-| Languages detected | 21 |
+| Source-code lines analyzed | 61,566 |
+| Languages detected | 18 |
 
 <p align="center">
   <img src="./assets/language-distribution.svg" width="900" alt="Actual source-code language distribution">
@@ -223,16 +223,16 @@ Improve
 
 | Language | Code lines | Share |
 |---|---:|---:|
-| Kotlin | 17,488 | 27.1% |
-| TypeScript | 13,939 | 21.6% |
-| PHP | 7,907 | 12.2% |
-| JavaScript | 7,464 | 11.6% |
-| HTML | 4,389 | 6.8% |
-| Python | 3,804 | 5.9% |
-| CSS | 2,933 | 4.5% |
-| C++ | 2,564 | 4.0% |
-| Blade | 2,360 | 3.7% |
+| Kotlin | 17,488 | 28.4% |
+| PHP | 13,032 | 21.2% |
+| TypeScript | 11,332 | 18.4% |
+| Blade | 6,779 | 11.0% |
+| Python | 3,804 | 6.2% |
+| CSS | 3,476 | 5.6% |
+| C++ | 2,564 | 4.2% |
+| JavaScript | 1,566 | 2.5% |
 | C/C++ Header | 574 | 0.9% |
-| SVG | 215 | 0.3% |
-| Arduino Sketch | 188 | 0.3% |
+| SVG | 244 | 0.4% |
+| PowerShell | 178 | 0.3% |
+| Gradle | 174 | 0.3% |
 <!-- PROFILE_STATS_END -->
