@@ -100,10 +100,10 @@ E-learning platform backend API with courses, protected video, Paymob payments, 
 
 ---
 
-### 🚀 TheFirstProject2D *(private)*
+### 🚀 LUA_LANDER_2D *(private)*
 **Unity 6000.4.6f1 • C# • URP 2D • Cinemachine**
 
-A 2D lunar-lander game with physics-based landing, fuel and health management, three levels, defense turrets and pickups.
+A 2D lunar-lander game with physics-based landing, fuel and health management, three levels, defense turrets and pickups — 134 C# files and about 6,355 lines of actual code.
 
 ---
 
