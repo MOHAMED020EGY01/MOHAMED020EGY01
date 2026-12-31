@@ -94,7 +94,7 @@ I enjoy taking a problem from **idea → architecture → implementation → wor
 ## 🚀 Selected Work
 
 ### 🎓 Graduation Server *(private)*
-**Laravel 12 • PHP • MySQL • Sanctum • LiveKit • Pusher • Redis**
+**Laravel 13 • PHP • MySQL • Sanctum • LiveKit • Pusher • Redis**
 
 E-learning platform backend API with courses, protected video, Paymob payments, LiveKit live sessions, realtime chat, assessments and AI summaries.
 
