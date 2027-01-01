@@ -116,6 +116,13 @@ A local-first Android habit tracking application with rich UI, custom scheduling
 
 ---
 
+### 🌿 Ratb (رَطْب) *(private)*
+**Kotlin • Jetpack Compose • Material 3 • Room • Hilt • ONNX Runtime**
+
+An offline, Arabic-first Android azkar app (v0.5.0, Android 8.0+) with the full Hisn al-Muslim collection — 132 categories and 322 azkar — plus a tasbih counter, on-device voice recitation feedback, daily reminders and Android Auto support, with no accounts, ads or backend.
+
+---
+
 ### 🏢 Project Management System
 **Laravel • PHP • MySQL • REST API • Real-time Chat**
 
